@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "version": "2.3.0",
+  "releasedAt": "2026-12-25",
+  "summary": "Routine maintenance release.",
+  "summaryByLocale": {
+    "zh-CN": "常规维护更新。",
+    "zh-TW": "常規維護更新。",
+    "en": "Routine maintenance release."
+  },
+  "downloadUrl": "https://github.com/AdvenIX8/Sitodek/releases"
+}
