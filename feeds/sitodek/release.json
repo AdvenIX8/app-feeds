@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "2.3.0",
-  "releasedAt": "2026-12-25",
-  "summary": "Routine maintenance release.",
+  "version": "2.4.0",
+  "releasedAt": "2026-12-29",
+  "summary": "Architecture optimization and stability improvements.",
   "summaryByLocale": {
-    "zh-CN": "常规维护更新。",
-    "zh-TW": "常規維護更新。",
-    "en": "Routine maintenance release."
+    "zh-CN": "架构优化与稳定性提升。",
+    "zh-TW": "架構優化與穩定性提升。",
+    "en": "Architecture optimization and stability improvements."
   },
-  "downloadUrl": "https://github.com/AdvenIX8/Sitodek/releases"
+  "downloadUrl": "https://github.com/AdvenIX8/Sitodek/releases/tag/v2.4.0"
 }
